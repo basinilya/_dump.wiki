@@ -1,0 +1,15 @@
+[[#setApplyDestination|setApplyDestination]]
+
+[[#setApplyDestination(javax.activation.DataHandler)|setApplyDestination(javax.activation.DataHandler)]]
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<span id="setApplyDestination">setApplyDestination()</span>
+
+blah blah
+
+<span id="setApplyDestination(javax.activation.DataHandler)">setApplyDestination(javax.activation.DataHandler)</span>
+
+blah blah
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
