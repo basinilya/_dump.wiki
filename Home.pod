@@ -4,8 +4,10 @@
 
 =for html
 <h1>Hello</h1>
-<a href="#setApplyDestination(javax.activation.DataHandler)">setApplyDestination(javax.activation.DataHandler)</a>
+<a href="#setApplyDestination(javax.activation.DataHandler)">setApplyDestination(javax.activation.DataHandler)</a><br>
+<a href="#setApplyDestination2">setApplyDestination2</a>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <a name="setApplyDestination(javax.activation.DataHandler)">
+<a name="setApplyDestination2">
 
 =cut
