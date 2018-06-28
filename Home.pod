@@ -1,0 +1,11 @@
+=pod
+
+=encoding UTF-8
+
+=for html
+<h1>Hello</h1>
+<a href="#setApplyDestination(javax.activation.DataHandler)">setApplyDestination(javax.activation.DataHandler)</a>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<a name="setApplyDestination(javax.activation.DataHandler)">
+
+=cut
