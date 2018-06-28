@@ -5,11 +5,11 @@
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-<span id="setApplyDestination">setApplyDestination()</span>
+### setApplyDestination
 
 blah blah
 
-<span id="setApplyDestination(javax.activation.DataHandler)">setApplyDestination(javax.activation.DataHandler)</span>
+### setApplyDestination(javax.activation.DataHandler)
 
 blah blah
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
