@@ -1,6 +1,6 @@
-[[chrome-anchors#setApplyDestination|setApplyDestination]]
+[setApplyDestination](#setApplyDestination)
 
-[[chrome-anchors#setApplyDestination(javax.activation.DataHandler)|setApplyDestination(javax.activation.DataHandler)]]
+[setApplyDestination(javax.activation.DataHandler)](#setApplyDestination(javax.activation.DataHandler))
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
