@@ -1,8 +1,8 @@
 === Constructor Summary ===
 
-[[#Test(byte[])|Test]]
+[[chrome-anchors#Test(byte[])|Test]]
 
-[[#Test(byte[],%20java.nio.charset.Charset)|Test]]
+[[chrome-anchors#Test(byte[],%20java.nio.charset.Charset)|Test]]
 
 
 
