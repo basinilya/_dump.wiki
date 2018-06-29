@@ -2,9 +2,9 @@
 
 [[chrome-anchors#Test(byte)|Test (no brackets)]]
 
-[[chrome-anchors#Test(byte[])|Test]]
+[[chrome-anchors#Test(byte[])|Test]](byte[] bytes)
 
-[[chrome-anchors#Test(byte[],%20java.nio.charset.Charset)|Test]]
+[[chrome-anchors#Test(byte[],%20java.nio.charset.Charset)|Test]](byte[] bytes, Charset charset)
 
 
 
