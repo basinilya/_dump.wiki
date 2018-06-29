@@ -5,12 +5,23 @@
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-<a id="aab" name="aab">aab</a>
-### setApplyDestination
+=== Constructor Detail ===
 
-blah blah
+<a name="Test(byte[])"></a>
 
-### setApplyDestination(javax.activation.DataHandler)
+Test
 
-blah blah
+<pre>public&nbsp;Test(byte[]&nbsp;bytes)</pre>
+
+Blah
+
+<a name="Test(byte[], java.nio.charset.Charset)"></a>
+
+Test
+
+<pre>public&nbsp;Test(byte[]&nbsp;bytes,
+    java.nio.charset.Charset&nbsp;charset)</pre>
+
+Blah
+
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
