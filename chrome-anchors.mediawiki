@@ -6,6 +6,7 @@
 
 [[chrome-anchors#Test(byte[],%20java.nio.charset.Charset)|Test]](byte[] bytes, Charset charset)
 
+[[chrome-anchors#user-content-Test(byte%5B%5D,%20java.nio.charset.Charset)|user-content-Test]]
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
