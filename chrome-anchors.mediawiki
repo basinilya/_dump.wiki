@@ -11,7 +11,7 @@
 
 Test
 
-<pre>public&nbsp;Test(byte[]&nbsp;bytes)</pre>
+<pre>public Test(byte[] bytes)</pre>
 
 Blah
 
@@ -19,8 +19,8 @@ Blah
 
 Test
 
-<pre>public&nbsp;Test(byte[]&nbsp;bytes,
-    java.nio.charset.Charset&nbsp;charset)</pre>
+<pre>public Test(byte[] bytes,
+    java.nio.charset.Charset charset)</pre>
 
 Blah
 
