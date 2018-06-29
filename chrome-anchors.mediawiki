@@ -1,6 +1,9 @@
-[setApplyDestination](#setApplyDestination)
+=== Constructor Summary ===
 
-[setApplyDestination(javax.activation.DataHandler)](#setApplyDestination(javax.activation.DataHandler))
+[[#Test(byte[])|Test]]
+
+[[#Test(byte[],%20java.nio.charset.Charset)|Test]]
+
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
