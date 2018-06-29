@@ -1,5 +1,7 @@
 === Constructor Summary ===
 
+[[chrome-anchors#Test(byte)|Test (no brackets)]]
+
 [[chrome-anchors#Test(byte[])|Test]]
 
 [[chrome-anchors#Test(byte[],%20java.nio.charset.Charset)|Test]]
@@ -9,6 +11,8 @@
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 === Constructor Detail ===
+
+<a name="Test(byte)"></a>
 
 <a name="Test(byte[])"></a>
 
